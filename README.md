@@ -1,6 +1,5 @@
 # campusbites-erd
 Entity-Relationship Diagram (ERD) and database schema analysis for the CampusBites food delivery app
-# CampusBites Food Delivery App — ERD
 
 **Course:** DBMS and SQL Laboratory (Assignment 1)  
 **Institution:** REVA Academy for Corporate Excellence, REVA University  
